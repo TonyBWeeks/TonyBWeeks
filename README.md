@@ -16,6 +16,8 @@ I currently work within Amazon's robotics fulfillment operations while continuin
 
 My objective is to combine decades of professional leadership experience with practical technical skills to build a career in IT infrastructure, networking, data center operations, and cybersecurity.
 
+**Current certification focus:** CompTIA Network+ (N10-009)
+
 ## Technical Skills
 
 | Technology | Areas of Study and Practice |
@@ -36,6 +38,8 @@ My objective is to combine decades of professional leadership experience with pr
 
 ### Networking Labs
 
+**[View My Networking Labs](https://github.com/TonyBWeeks/networking-labs)**
+
 Hands-on Cisco Packet Tracer projects focused on building, configuring, testing, and troubleshooting enterprise networking environments.
 
 - IPv4 Addressing and Subnetting
@@ -49,6 +53,8 @@ Hands-on Cisco Packet Tracer projects focused on building, configuring, testing,
 - EtherChannel
 
 ### IT Equipment and Asset Management
+
+**[View My IT Equipment Coordinator Labs](https://github.com/TonyBWeeks/it-equipment-coordinator-labs)**
 
 Practical projects demonstrating IT equipment lifecycle management and operational accountability.
 
@@ -80,8 +86,8 @@ Practical projects demonstrating IT equipment lifecycle management and operation
 
 | Certification or Education | Status |
 |---|---|
-| Santa Fe College — Network Infrastructure | Coursework Completed |
-| Santa Fe College — Cybersecurity | Coursework Completed |
+| Santa Fe College — Network Infrastructure | Relevant Coursework |
+| Santa Fe College — Cybersecurity | Relevant Coursework |
 | CompTIA A+ | Earned 2018 |
 | CompTIA Network+ (N10-009) | In Progress |
 | AWS Certified Cloud Practitioner | Planned |
