@@ -123,4 +123,4 @@ My goal is not simply to earn certifications, but to understand the technologies
 ---
 
 *Building technical knowledge. Developing practical skills. Delivering professional results.*
--->
+
