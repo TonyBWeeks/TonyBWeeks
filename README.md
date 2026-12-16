@@ -4,6 +4,8 @@
 
 U.S. Army Veteran | Experienced Operations Leader | IT Professional in Development
 
+![Profile views](https://komarev.com/ghpvc/?username=TonyBWeeks&label=Profile%20views&color=0e75b6&style=flat)
+
 ## About Me
 
 I am an experienced business owner, General Manager, operations leader, and U.S. Army veteran transitioning into information technology, network infrastructure, and cybersecurity.
